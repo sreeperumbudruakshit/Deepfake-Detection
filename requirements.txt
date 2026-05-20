@@ -1,0 +1,10 @@
+numpy
+opencv-python
+tqdm
+tensorflow
+scikit-learn
+seaborn
+matplotlib
+joblib
+kaggle
+python-dotenv

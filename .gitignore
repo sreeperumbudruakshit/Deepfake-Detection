@@ -1,0 +1,65 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Environment Variables / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS / Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+
+# =========================
+# Dataset / Generated Files
+# =========================
+data/
+datasets/
+
+# Model Artifacts
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# NumPy Arrays
+*.npy
+*.npz
+
+# Output Files
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.csv
+outputs/*.json
+
+# Logs
+*.log
+
+# =========================
+# Keep Empty Output Folder
+# =========================
+!outputs/.gitkeep
